@@ -1,4 +1,4 @@
-# Hi, I'm Gabriella :)
+# Hi, I'm Gabriella :}
 
 I'm a computer science student at Stanford. I like making things that help people, communities, and creativity.
 
